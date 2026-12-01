@@ -27,6 +27,7 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - LM-02 enwik8 (200M tokens, seed 2): valid 1.403 / test 1.387 bits per byte
 - LM-02 enwik8 (200M tokens, seed 3): valid 1.401 / test 1.384 bits per byte
 - LM-02 enwik8 (1B tokens): valid 1.329 / test 1.326 bits per byte
+- LM-02 (enwik9, 1B tokens): valid 1.165 / test 1.158 bits per byte
 - Peak GPU memory at length 2048 (batch 1): train 1099 MB, inference 558 MB
 - Peak GPU memory at length 8192 (batch 1): train 13554 MB, inference 7560 MB
 - LM-05 recall `lm05v3`: 4 pairs @ 512: 1.00 (keys removed 0.14); 4 pairs @ 2048: 0.73 (keys removed 0.04); 16 pairs @ 512: 0.07 (keys removed 0.07); 16 pairs @ 2048: 0.07 (keys removed 0.07)
